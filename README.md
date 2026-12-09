@@ -2,7 +2,7 @@
 
   <h3>Hi 👋, I'm Yashas Shetty</h3>
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077b6,100:52b788&height=200&section=header&text=YASHAS&fontSize=70&fontColor=ffffff&fontAlignY=42" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077b6,100:52b788&height=200&section=header&text=YASHAS SHETTY&fontSize=70&fontColor=ffffff&fontAlignY=42" width="100%" />
 
   <h4>AI & ML Undergraduate | Full-Stack & 3D Web Developer</h4>
 
