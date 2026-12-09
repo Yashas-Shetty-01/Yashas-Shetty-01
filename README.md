@@ -1,6 +1,6 @@
 <div align="center">
 
-  <h3>Hi 👋, I'm Yashas</h3>
+  <h3>Hi 👋, I'm Yashas Shetty</h3>
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077b6,100:52b788&height=200&section=header&text=YASHAS&fontSize=70&fontColor=ffffff&fontAlignY=42" width="100%" />
 
