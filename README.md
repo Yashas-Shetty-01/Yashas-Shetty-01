@@ -1,8 +1,8 @@
 <div align="center">
 
-  <h3>Hi 👋, I'm Yashas</h3>
+  <h3>Hi 👋, I'm Yashas Shetty</h3>
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077b6,100:52b788&height=200&section=header&text=YASHAS&fontSize=70&fontColor=ffffff&fontAlignY=42" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077b6,100:52b788&height=200&section=header&text=YASHAS%20SHETTY&fontSize=55&fontColor=ffffff&fontAlignY=42" width="100%" />
 
   <h4>AI & ML Undergraduate | Full-Stack & 3D Web Developer</h4>
 
@@ -119,8 +119,8 @@ An interactive architectural showcase presenting residential properties in 3D an
 ### 📊 GitHub Statistics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Yashas-Shetty-01&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yashas-Shetty-01&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most used languages" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=Yashas-Shetty-01&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub statistics" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Yashas-Shetty-01&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most used languages" />
 </div>
 
 ---
@@ -136,7 +136,7 @@ An interactive architectural showcase presenting residential properties in 3D an
 ### 📈 Contribution Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Yashas-Shetty-01&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Yashas-Shetty-01&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
 </div>
 
 ---
